@@ -299,3 +299,41 @@ tfoot td {
 
 /* ===== Mục 4.7 (Pha 2): Responsive, mobile-first ===== */
 /* PHA_2 */
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+.header-inner {
+    flex-wrap: wrap;
+}
+
+.card {
+    flex-direction: column;
+}
+
+.footer-inner {
+    flex-direction: column;
+}
+
+.footer-col {
+    flex-basis: auto;
+}
+
+/* Tablet trở lên */
+@media (min-width: 768px) {
+    .card {
+        flex-direction: row;
+    }
+}
+
+/* Desktop */
+@media (min-width: 1024px) {
+    .footer-inner {
+        flex-direction: row;
+    }
+
+    .footer-col {
+        flex-basis: 220px;
+    }
+}
